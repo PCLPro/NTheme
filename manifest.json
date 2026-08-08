@@ -1,0 +1,26 @@
+{
+  "id": "com.github.pclpro.ntheme",
+  "name": "PCL-N Theme",
+  "author": {
+    "githubLogin": "PCLPro",
+    "displayName": "PCLPro"
+  },
+  "description": "为PCL Nex提供一个PCL-N样式的选择",
+  "readmeUrl": "README.md",
+  "repository": "https://github.com/PCLPro/NTheme",
+  "group": "主题",
+  "tags": ["theme", "pcl-n"],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "pclCoreVersion": "2026.07.1",
+      "downloads": {
+        "anycpu": {
+          "packageUrl": "https://github.com/PCLPro/NTheme/releases/download/v1.2.0/com.github.pclpro.ntheme-1.2.0-anycpu.pclx",
+          "sha256": "32783AFB0035C39E9501A0F514EB1F2C837178E8BA7163F4AA0FC55E44AF86BB"
+        }
+      },
+      "releaseNotes": "https://github.com/PCLPro/NTheme/releases/tag/v1.2.0"
+    }
+  ]
+}
